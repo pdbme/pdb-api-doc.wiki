@@ -2,14 +2,37 @@
 
 ## Getting started
 
-Request to our API (only by HTTPS) 
-[https://api.porndb.me/api](https://api.porndb.me/api/) 
-must be authorized by an valid API key that is submitted by HTTP-Header **X-PORNDB-APIKEY**
+### Introduction
+The porndb API can be reached via:
 
-Please register an account at [porndb.me](http://app.porndb.me) and you will find your API key in the profile section.
+`https://api.porndb.me/api`
 
-All request are HTTP POST-requests. Results are returned in JSON. Request parameters are submitted in JSON (body part).
+### Request types
 
-## Make your first request
+All request must be HTTP POST-requests. Results are returned in JSON. Request parameters are submitted in JSON (body part).
+
+### Authorization
+
+API requires the users API key to be supplied all API requests in order for it to work. The API key is randomly generated and is static unless the user decides to change the key. Also keep your API key a secret, never post it in public. The user can see their API key in the [profile](https://app.porndb.me/profile) section. Please register an account at [porndb.me](http://app.porndb.me) to use our API.
+
+API requests must be authorized by an valid API key that is submitted by HTTP-Header:
+
+`X-PORNDB-APIKEY`
+
+### HTTP Headers
+
+```http
+Content-Type:    application/json
+X-PORNDB-APIKEY: ee16851b3df8265eb2ec17ac77455d90
+```
+
+
+## API functions overview
+
+| Function | Description |
+|----------|-------------|
+| sdf      | sadfasd     |
+|          |             |
+|          |             |
 
 
