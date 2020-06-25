@@ -4,6 +4,10 @@
 
 Query all pornsites and use a filter to search for specific sites.
 
+| URL |
+|------------|
+| `/api/Pornsite/GetByFilter` |
+
 | Input Parameter | Description |
 |------------|-------------|
 | `Searchword` optional | Filter title by a searchword |
