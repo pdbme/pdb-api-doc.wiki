@@ -31,8 +31,7 @@ X-PORNDB-APIKEY: ee16851b3df8265eb2ec17ac77455d90
 
 | Function | Description |
 |----------|-------------|
-| sdf      | sadfasd     |
-|          |             |
-|          |             |
+| Pornsite/GetByFilter | Search list of pornsites and get there name and id |
+
 
 
