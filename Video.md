@@ -22,8 +22,7 @@ Query all porn videos and use a filter to search for specific videos.
 | - | - |
 | `SettingSearch.DisplaySettings.HideSource` optional | Show only sources from the filter source list |
 | `SettingSearch.DisplaySettings.FavoriteSource` optional | Directly download from favorite source (possible values: Usenet, Torrent, Tube, FileHost) |
-
-
+| - | - |
 | `Take` | Paging: take a maximum number of result entries |
 | `Page` | Paging: start with a specific result page |
 
