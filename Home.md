@@ -26,6 +26,17 @@ Content-Type:    application/json
 X-PORNDB-APIKEY: ee16851b3df8265eb2ec17ac77455d90
 ```
 
+### Paging
+
+All major query functions in the API have paging limits that should be submitted with the JSON body. The attributes `page` and `take` are for paging.  Here is an example where we are requesting the first result page with a maximum of 50 result entries that contain a searchword poolparty in the title:
+
+```json
+{
+    "Searchword": "poolparty",
+    "Take": 50,
+    "Page": 1
+}
+```
 
 ## API functions overview
 
