@@ -134,3 +134,16 @@ Response
         }
 ]
 ```
+
+## GetDetail
+
+Get details of a specific video.
+
+| URL |
+|------------|
+| `/api/Video/GetDetail` |
+
+| Input Parameter | Description |
+|------------|-------------|
+| `VideoId` optional |  |
+| `ReleaseId` optional | Filter by id |
