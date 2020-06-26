@@ -163,4 +163,57 @@ Get list of all releases of a specific video.
 | `videoId` | Id of the porn video |
 | `links` | External links regarding this release |
 
+Request
+```json
+{
+    "ReleaseId": 67595,
+    "VideoId": 0
+}
+```
 
+Response
+```json
+{
+    "message": null,
+    "success": true,
+    "page": 0,
+    "take": 0,
+    "resultTotal": 0,
+    "totalPages": 0,
+    "resultList": [
+        {
+            "compId": "t-10101",
+            "id": 10101,
+            "title": "DarkX.20.03.05.Athena.Faris.Interracial.Teen.Cutie.XXX.1080p.MP4-KTR",
+            "rType": "nzb",
+            "created": "2020-03-05T05:26:26",
+            "siteId": 5,
+            "downloadLink": "https://api.nzbgeek.info/api?t=get&id=******&apikey=*************",
+            "detailUrl": "",
+            "sitename": "nzbgeek.info",
+            "siteUrl": "https://nzbgeek.info/",
+            "sourceId": 5,
+            "hasNzb": 1,
+            "description": "",
+            "videoId": 40701,
+            "links": null
+        },
+        {
+            "compId": "t-10117",
+            "id": 10117,
+            "title": "DarkX.20.03.05.Athena.Faris.Interracial.Teen.Cutie.XXX.XviD-iPT.Team",
+            "rType": "nzb",
+            "created": "2020-03-05T05:32:59",
+            "siteId": 5,
+            "downloadLink": "https://api.nzbgeek.info/api?t=get&id=********&apikey=***********",
+            "detailUrl": "",
+            "sitename": "nzbgeek.info",
+            "siteUrl": "https://nzbgeek.info/",
+            "sourceId": 5,
+            "hasNzb": 1,
+            "description": "",
+            "videoId": 40701,
+            "links": null
+        }
+]
+```
