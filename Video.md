@@ -36,30 +36,87 @@ Query all porn videos and use a filter to search for specific videos.
 Request
 ```json
 {
-    "Searchword": "21",
-    "Take": 50,
-    "Page": 1
+    "Page":1,
+    "Take":20,
+    "Searchword":"",
+    "OnlySubscribedPornsite": true,
+    "SettingSearch": {
+        "FilterSubscriptions": {
+            "MyPornstars": true,
+            "MyPornsites": true,
+            "MyPlaylists": false
+        },
+        "FilterSource": {
+            "Usenet": false,
+            "Filehost": false,
+            "Torrent": false,
+            "Tube": false
+        },
+        "DisplaySettings": {
+            "HideSource": false,
+            "FavoriteSource": "Usenet"
+        }
+    }
 }
 ```
 
 Response
 ```json
-[
-    {
-        "id": 183,
-        "sitename": "21Naturals",
-        "videoCount": 41,
-        "url": ""
-    },
-    {
-        "id": 235,
-        "sitename": "21FootArt",
-        "videoCount": 21,
-        "url": ""
-    }
+{
+    "message": null,
+    "success": true,
+    "page": 1,
+    "take": 20,
+    "resultTotal": 34,
+    "totalPages": 2,
+    "resultList": [
+        {
+            "siteId": 183,
+            "siteName": "21Naturals",
+            "created": "2020-06-12T08:23:18",
+            "videoId": 49794,
+            "releaseDate": "2020-06-12T00:00:00",
+            "releaseId": 82630,
+            "releaseTitle": "21Naturals.20.06.12.Mia.Split.Power.Of.Love.XXX.1080p.MP4-KTR",
+            "videoTitle": "Mia Split Power Of Love",
+            "previewThumb": "https://porndb.b-cdn.net/tube/13/33/133344_1.jpg",
+            "pornstar1Name": null,
+            "pornstar1": null,
+            "pornstar2": null,
+            "pornstar2Name": null,
+            "gmlStudioId": null,
+            "releaseDateLabel": "12-Jun",
+            "titleExtended": "21Naturals 20.06.12 Mia Split Power Of Love",
+            "previewVideo": null,
+            "subscriptions": {
+                "hasPornsiteSubscription": false,
+                "hasPornstar1Subscription": false,
+                "hasPornstar2Subscription": false
+            }
+        },
+        {
+            "siteId": 183,
+            "siteName": "21Naturals",
+            "created": "2020-04-24T06:17:54",
+            "videoId": 44920,
+            "releaseDate": "2020-04-24T00:00:00",
+            "releaseId": 74917,
+            "releaseTitle": "21Naturals.20.04.24.Kinuski.Happily.Married.XXX.1080p.MP4-KTR",
+            "videoTitle": "Kinuski Happily Married",
+            "previewThumb": "https://porndb.b-cdn.net/tube/92/80/92804_1.jpg",
+            "pornstar1Name": null,
+            "pornstar1": null,
+            "pornstar2": null,
+            "pornstar2Name": null,
+            "gmlStudioId": null,
+            "releaseDateLabel": "24-Apr",
+            "titleExtended": "21Naturals 20.04.24 Kinuski Happily Married",
+            "previewVideo": null,
+            "subscriptions": {
+                "hasPornsiteSubscription": false,
+                "hasPornstar1Subscription": false,
+                "hasPornstar2Subscription": false
+            }
+        }
 ]
 ```
-
-##
-
-https://api.porndb.me/api/Video/Get
