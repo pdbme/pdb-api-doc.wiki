@@ -137,7 +137,7 @@ Response
 
 ## GetDetail
 
-Get details of a specific video.
+Get list of all releases of a specific video.
 
 | URL |
 |------------|
@@ -150,9 +150,17 @@ Get details of a specific video.
 
 | Output Parameter (resultList) | Description |
 |------------|-------------|
-| `compId` | Id of the pornsite which released the video |
+| `compId` | computed Id of the release |
 | `id` | Name of the pornsite which released the video  |
-| `title` | Id of the video, used for future reference of the video (e.g. GetDetail) |
-| `releaseDate` |  |
-| `releaseDate` |  |
+| `title` | Release title |
+| `rType` | Release type |
+| `siteId` | Id of the release site that provided the release |
+| `downloadLink` | Download link to the release |
+| `detailUrl` | Detail link to the release |
+| `sitename` | Name of the site that provided the release |
+| `siteUrl` | Url of the site that provided the release  |
+| `description` | Release description |
+| `videoId` | Id of the porn video |
+| `links` | External links regarding this release |
+
 
