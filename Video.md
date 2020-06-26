@@ -145,5 +145,14 @@ Get details of a specific video.
 
 | Input Parameter | Description |
 |------------|-------------|
-| `VideoId` optional |  |
-| `ReleaseId` optional | Filter by id |
+| `VideoId` optional | VideoId to get details for |
+| `ReleaseId` optional | ReleaseId of video to get details for |
+
+| Output Parameter (resultList) | Description |
+|------------|-------------|
+| `compId` | Id of the pornsite which released the video |
+| `id` | Name of the pornsite which released the video  |
+| `title` | Id of the video, used for future reference of the video (e.g. GetDetail) |
+| `releaseDate` |  |
+| `releaseDate` |  |
+
