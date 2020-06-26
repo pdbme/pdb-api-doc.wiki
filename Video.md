@@ -26,12 +26,26 @@ Query all porn videos and use a filter to search for specific videos.
 | `Take` | Paging: take a maximum number of result entries |
 | `Page` | Paging: start with a specific result page |
 
-| Output Parameter | Description |
+| Output Parameter (resultList) | Description |
 |------------|-------------|
-| `id` | Id |
-| `sitename` | Name |
-| `videoCount` | How many videos has this pornsite |
-| `url` | Url |
+| `siteId` | Id of the pornsite which released the video |
+| `sitename` | Name of the pornsite which released the video  |
+| `videoId` | Id of the video, used for future reference of the video (e.g. GetDetail) |
+| `releaseDate` | scene release date |
+| `releaseId` | scene release id |
+| `releaseTitle` | Release title |
+| `videoTitle` | Video title |
+| `previewThumb` | Url to a thumbnail preview image |
+| `pornstar1` | Id of pornstar 1 acting in video |
+| `pornstar1Name` | Name of pornstar 1 acting in video|
+| `pornstar2` | Id of pornstar 2 acting in video|
+| `pornstar2Name` | Name of pornstar 2 acting in video|
+| `gmlStudioId` | deprecated |
+| `titleExtended` | More readable release title |
+| `previewVideo` | Url to a preview video |
+| `subscriptions.hasPornsiteSubscription` | Bool flag if user has a subscription to this pornsite |
+| `subscriptions.hasPornstar1Subscription` | Bool flag if user has a subscription to pornstar 1 |
+| `subscriptions.hasPornstar2Subscription` | Bool flag if user has a subscription to pornstar 2 |
 
 Request
 ```json
